@@ -10,8 +10,7 @@ small C++ facade so no node ever asks you for a world context.
 ## 1. Quick start
 
 1. Drop the `Vaeneth` folder into your project's `Plugins/` directory and
-   restart the editor. The content ships inside the plugin — there is nothing
-   else to copy.
+   restart the editor. The content ships inside the plugin at `Content/Music/`.
 2. Open `L_VN_MusicDemo` and press Play. Walk towards **+X** through the seven
    stations.
 3. Duplicate `DA_VN_DemoMusicSet` and point it at your own audio.
